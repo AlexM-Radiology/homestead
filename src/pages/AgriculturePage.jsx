@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import BrandMark from '../components/BrandMark.jsx'
 import './AgriculturePage.css'
 
 function AgriculturePage() { 
@@ -15,11 +14,6 @@ function AgriculturePage() {
         <Link className="text-link" to="/#our-pillars">
           <span aria-hidden="true">←</span> All pillars
         </Link>
-        <div className="pillar-orb" aria-hidden="true">
-          <div className="orb-ring" />
-          <div className="orb-ring" />
-          <div className="orb-core"><BrandMark /></div>
-        </div>
         <span className="pillar-page-index">02</span>
       </section>
       <section className="pillar-content">

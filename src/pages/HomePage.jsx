@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import BrandMark from '../components/BrandMark.jsx'
 import './HomePage.css'
 
 function HomePage() {
@@ -8,10 +7,10 @@ function HomePage() {
       <section className="home-hero">
         <div className="hero-copy">
           <p className="eyebrow">
-            <span className="eyebrow-dot" /> Building legacy through ethical enterprises
+            <span className="eyebrow-dot" /> The homestead mandate<span/>
           </p>
           <h1>
-            A better future is built <em>close to home.</em>
+            Building legacy through <em>ethical enterprises.</em>
           </h1>
           <p className="hero-description">
             Homestead brings health, food, and technology together to help every community put down stronger roots.
@@ -28,29 +27,6 @@ function HomePage() {
             <span className="note-line" />
             <span>Rooted in place. Looking ahead.</span>
           </div>
-        </div>
-        <div className="hero-art" aria-label="Three pillars supporting a shared future">
-          <div className="art-sun" />
-          <div className="art-orbit orbit-one" />
-          <div className="art-orbit orbit-two" />
-          <div className="art-center">
-            <BrandMark />
-            <span>
-              STRONGER
-              <br />
-              TOGETHER
-            </span>
-          </div>
-          <span className="art-label label-health">
-            <i /> Health
-          </span>
-          <span className="art-label label-land">
-            <i /> Land
-          </span>
-          <span className="art-label label-connection">
-            <i /> Connection
-          </span>
-          <span className="art-caption">THREE PILLARS · ONE SHARED FUTURE</span>
         </div>
         <div className="hero-index">
           <span>01</span> — 04

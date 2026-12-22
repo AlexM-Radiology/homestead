@@ -1,7 +1,7 @@
 .home-hero {
   min-height: 585px;
   display: grid;
-  grid-template-columns: 1.03fr 0.97fr;
+  grid-template-columns: 1fr;
   align-items: center;
   position: relative;
   padding: 66px 6.1% 76px;
@@ -72,126 +72,6 @@
   width: 29px;
   height: 1px;
   background: var(--clay);
-}
-
-.hero-art {
-  width: min(100%, 470px);
-  aspect-ratio: 1;
-  justify-self: end;
-  position: relative;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 50% 49%, rgba(245, 231, 205, 0.7), transparent 49%),
-    radial-gradient(circle at 50% 50%, #f5f0e5 0, #eeebdf 67%, transparent 67.5%);
-}
-
-.art-sun {
-  width: 37%;
-  aspect-ratio: 1;
-  position: absolute;
-  top: 11%;
-  right: 12%;
-  border-radius: 50%;
-  background: #e8c89f;
-  opacity: 0.65;
-}
-
-.art-orbit {
-  position: absolute;
-  border: 1px solid rgba(47, 91, 67, 0.25);
-  border-radius: 50%;
-}
-
-.orbit-one {
-  width: 68%;
-  height: 68%;
-}
-
-.orbit-two {
-  width: 88%;
-  height: 43%;
-  transform: rotate(-35deg);
-  border-color: rgba(179, 118, 79, 0.3);
-}
-
-.art-center {
-  width: 37%;
-  aspect-ratio: 1;
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  border-radius: 50%;
-  background: var(--forest);
-  box-shadow: 0 15px 40px rgba(39, 73, 54, 0.2);
-  color: #f7f5eb;
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  line-height: 1.6;
-  text-align: center;
-}
-
-.art-center .brand-mark {
-  width: 43px;
-  color: #e9d8b8;
-}
-
-.art-label {
-  position: absolute;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  padding: 8px 12px;
-  border: 1px solid rgba(47, 91, 67, 0.1);
-  border-radius: 30px;
-  background: rgba(250, 248, 242, 0.92);
-  box-shadow: 0 5px 16px rgba(42, 48, 36, 0.06);
-  color: var(--ink);
-  font-size: 10px;
-}
-
-.art-label i {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--forest);
-}
-
-.label-health {
-  top: 22%;
-  left: 18%;
-}
-
-.label-land {
-  top: 46%;
-  right: 2%;
-}
-
-.label-connection {
-  bottom: 17%;
-  left: 24%;
-}
-
-.label-land i {
-  background: #b2784f;
-}
-
-.label-connection i {
-  background: #8d9872;
-}
-
-.art-caption {
-  position: absolute;
-  bottom: 1%;
-  color: #898c7e;
-  font-size: 8px;
-  letter-spacing: 0.14em;
 }
 
 .hero-index {
@@ -516,10 +396,6 @@
     padding: 50px 3% 60px;
   }
 
-  .hero-art {
-    width: 100%;
-  }
-
   .hero-index {
     right: 0;
   }
@@ -545,11 +421,6 @@
 
   .hero-note {
     margin-top: 27px;
-  }
-
-  .hero-art {
-    width: min(100%, 390px);
-    align-self: center;
   }
 
   .hero-index {

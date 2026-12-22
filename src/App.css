@@ -106,49 +106,6 @@ h2 em {
   margin-top: 28px;
 }
 
-.pillar-orb {
-  width: min(36vw, 430px);
-  min-width: 280px;
-  aspect-ratio: 1;
-  position: absolute;
-  top: 50%;
-  right: 6%;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255,255,255,0.7), rgba(255,255,255,0) 69%);
-  transform: translateY(-50%);
-}
-
-.orb-ring {
-  width: 72%;
-  height: 72%;
-  position: absolute;
-  border: 1px solid color-mix(in srgb, var(--page-accent), transparent 68%);
-  border-radius: 50%;
-}
-
-.orb-ring:nth-child(2) {
-  width: 92%;
-  height: 46%;
-  transform: rotate(-36deg);
-}
-
-.orb-core {
-  width: 40%;
-  aspect-ratio: 1;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--page-accent);
-  box-shadow: 0 18px 45px color-mix(in srgb, var(--page-accent), transparent 78%);
-}
-
-.orb-core .brand-mark {
-  width: 48%;
-  color: #fffdf5;
-}
-
 .pillar-page-index {
   position: absolute;
   right: 5%;
@@ -264,10 +221,6 @@ h2 em {
     padding-left: 7%;
   }
 
-  .pillar-orb {
-    right: -10%;
-    opacity: 0.75;
-  }
 }
 
 @media (max-width: 620px) {
@@ -289,16 +242,6 @@ h2 em {
 
   .hero-description {
     font-size: 13px;
-  }
-
-  .pillar-orb {
-    width: 68vw;
-    min-width: 0;
-    top: auto;
-    right: -8%;
-    bottom: -14%;
-    transform: none;
-    opacity: 0.72;
   }
 
   .pillar-page-index {
