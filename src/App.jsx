@@ -9,33 +9,52 @@ import './App.css'
 
 function App() {
   return (
-    <div className="site-shell">
-      <Header />
+    <>
+      <div className="site-shell">
+        <Header />
+      </div>
       <Routes>
         <Route
           path="/"
           element={
             <>
               <HomePage />
-              <Footer />
+              <div className="site-shell">
+                <Footer />
+              </div>
             </>
           }
         />
         <Route
           path="/medical"
-          element={<><MedicalPage /><Footer /></>}
+          element={
+            <div className="site-shell">
+              <MedicalPage />
+              <Footer />
+            </div>
+          }
         />
         <Route
           path="/agriculture"
-          element={<><AgriculturePage /><Footer /></>}
+          element={
+            <div className="site-shell">
+              <AgriculturePage />
+              <Footer />
+            </div>
+          }
         />
         <Route
           path="/technology"
-          element={<><TechnologyPage /><Footer /></>}
+          element={
+            <div className="site-shell">
+              <TechnologyPage />
+              <Footer />
+            </div>
+          }
         />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-    </div>
+    </>
   )
 }
 
